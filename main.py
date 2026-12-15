@@ -32,7 +32,7 @@ def main():
             except ValueError:
                 print("Invalid task index.")
                 continue
-            mark_task_as_complete(index)
+            mark_task_as_complete(index - 1)
         elif choice == "3":
             view_pending_tasks()
         elif choice == "4":
